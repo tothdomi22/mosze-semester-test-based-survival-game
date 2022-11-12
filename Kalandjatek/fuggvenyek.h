@@ -23,3 +23,20 @@ void searchline(fstream& text, string number) {
 		j++;
 	}
 }
+
+string get_option(string x) {
+    string final = "";
+    char current_letter = 'a';
+    int var = 0;
+    for (int i = 0; i < x.length(); i++) {
+        current_letter = x[var];
+        if (current_letter != '*') {
+            final += current_letter;
+        }
+        else {
+            break;
+        }
+        var += 1;
+    }
+    return final;
+}
