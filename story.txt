@@ -1,0 +1,30 @@
+[0]
+2
+Elkezded a jatekot?
+1. Igen*1
+2. Nem*#
+[1]
+2
+Elindultok a hid fele, viszont javitast igenyel mivel benotte a dzsungel, igy csak a kessel vagy a kotellel lehet megjavitani.
+1. Kotel segitsegevel tovabbhaladsz*2
+2. Kes segitsegevel tovabbhaladsz*10 (ez szándékosan rossz)
+[2]
+2
+Jonnek a tigrisek
+1. Nem hasznalod a kesed*5
+2. Hasznalod a kesed*3
+[3]
+2
+Hasznalod a kesed a tigrisen, igy tovabbhaldsz. Ahogy bandukolsz tovabb megpillantasz egy fa figuat
+1. Elteszed*4
+2. Nem teszed el*5
+[4]
+2
+Haladsz tovabb, majd megpillantasz egy banyat, azonban az ajto zarva van. Meglatsz egy kart egy resben az ajtotol nem messze. Kit kersz meg hogy huzza meg?
+1. Te probalod meghuzni*5
+2. Megkered a hugodat, hogy huzza meg.*5
+[5]
+2
+A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
