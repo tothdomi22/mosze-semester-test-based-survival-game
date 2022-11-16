@@ -4,6 +4,7 @@ using namespace std;
 #include <fstream>
 #include "fuggvenyek.h"
 #include <vector>
+#include "fuggvenyek_return.h"
 
 
 

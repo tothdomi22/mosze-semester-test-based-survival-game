@@ -7,7 +7,7 @@ Elkezded a jatekot?
 2
 Elindultok a hid fele, viszont javitast igenyel mivel benotte a dzsungel, igy csak a kessel vagy a kotellel lehet megjavitani.
 1. Kotel segitsegevel tovabbhaladsz*2
-2. Kes segitsegevel tovabbhaladsz*10 (ez szándékosan rossz)
+2. Kes segitsegevel tovabbhaladsz*10 (szándékosan hibás destination)
 [2]
 2
 Jonnek a tigrisek

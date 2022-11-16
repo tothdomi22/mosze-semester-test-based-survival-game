@@ -1,5 +1,10 @@
+#pragma once
 #include <vector>
 #include <windows.h>
+#include "fuggvenyek_return.h"
+
+
+
 
 void searchline(fstream& story, string number) {
 	string temp, temp_nr;
@@ -10,7 +15,7 @@ void searchline(fstream& story, string number) {
 		i = 1;
 		temp_nr = "";
 		getline(story, temp);
-		while (temp[0] == '[' and temp[i] != ']') {
+		while (temp[0] == '[' && temp[i] != ']') {
 			temp_nr += temp[i];
 			i++;
 		}
@@ -20,42 +25,7 @@ void searchline(fstream& story, string number) {
 	}
 }
 
-string get_option(string x) {
-	string sfinal = "";
-	char current_letter = 'a';
-	int var = 0;
-	for (int i = 0; i < x.length(); i++) {
-		current_letter = x[var];
-		if (current_letter != '*') {
-			sfinal += current_letter;
-		}
-		else {
-			break;
-		}
-		var += 1;
-	}
-	return sfinal;
-}
 
-string get_direction(string x) {
-	string temp = "";
-	char current_letter = 'a';
-	int var = 0;
-	for (int i = 0; i < x.length(); i++) {
-		current_letter = x[var];
-		if (current_letter == '*') {
-			var += 1;
-			for (int j = var; j < x.length(); j++){
-				temp += x[var];
-				var += 1;
-			}
-			break;
-		}
-		var += 1;
-	}
-	return temp;
-
-}
 
 int optionscount(fstream& text) {
 	int num;
@@ -122,3 +92,5 @@ void answ(string& choice, vector<string>& dir, string& choice_dir, vector<string
 	dir.clear();
 	cout << endl << "______________________________________________________" << endl << endl;
 }
+
+
