@@ -7,17 +7,17 @@ Elkezded a jatekot?
 2
 Elindultok a hid fele, viszont javitast igenyel mivel benotte a dzsungel, igy csak a kessel vagy a kotellel lehet megjavitani.
 1. Kotel segitsegevel tovabbhaladsz*2
-2. Kes segitsegevel tovabbhaladsz*10 (szándékosan hibás destination)
+2. Kes segitsegevel tovabbhaladsz(szandekosan hibas destination)*10
 [2]
 2
-Jonnek a tigrisek
-1. Nem hasznalod a kesed*5
-2. Hasznalod a kesed*3
+Ahogy athaladsz a hidon szemben talaljatok magatokat ket tigrissel.
+1. Nem hasznalod a kesed mert el fog torni es lehet kesobb szukseg lesz ra*6
+2. Hasznalod a kesed hogy megold a tigriseket*3
 [3]
 2
 Hasznalod a kesed a tigrisen, igy tovabbhaldsz. Ahogy bandukolsz tovabb megpillantasz egy fa figuat
 1. Elteszed*4
-2. Nem teszed el*5
+2. Nem teszed el*7
 [4]
 2
 Haladsz tovabb, majd megpillantasz egy banyat, azonban az ajto zarva van. Meglatsz egy kart egy resben az ajtotol nem messze. Kit kersz meg hogy huzza meg?
@@ -25,6 +25,16 @@ Haladsz tovabb, majd megpillantasz egy banyat, azonban az ajto zarva van. Meglat
 2. Megkered a hugodat, hogy huzza meg.*5
 [5]
 2
-A jatek veget ert! Ujra szeretned kezdeni?
+A demo ezzel veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
+[6]
+2
+A tigrisek megettek teged es a csaladodat is, igy a jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
+[7]
+2
+A kesobbiekben ennek kovetkezmenye lesz csak no spoilerino, igy a jatek veget ert! Ujra szeretned kezdeni?
 1. Igen*1
 2. Nem*#
