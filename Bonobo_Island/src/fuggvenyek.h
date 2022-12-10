@@ -11,7 +11,7 @@ using namespace std;
 class Game
 {
 	fstream story; //ebbe lesz a sztori tárolva
-	scen_search G;
+	scenSearch G;
 	string question, choice_dir = "0", temp_str = "";
 	int b;
 	string choice = "";
