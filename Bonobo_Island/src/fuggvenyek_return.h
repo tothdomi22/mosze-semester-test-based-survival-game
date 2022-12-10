@@ -4,7 +4,7 @@ using namespace std;
 #include <string>
 
 
-class scen_search
+class scenSearch
 {
 	string go_sfinal;
 	char go_current_letter;
