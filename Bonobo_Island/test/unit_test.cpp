@@ -8,12 +8,12 @@ using namespace std;
 
 
 TEST(get, option) { //leteszteli hogy a get_option az csillag elotte reszt adja-e vissza
-	scen_search test1;
+	scenSearch test1;
 	EXPECT_EQ(test1.get_option("almafa*10"), "almafa");
 }
 
 TEST(get, direction) { //leteszteli hogy a get_direction az csillag utáni reszt adja-e vissza
-	scen_search test2;
+	scenSearch test2;
 	EXPECT_EQ(test2.get_direction("almafa*10"), "10");
 }
 
