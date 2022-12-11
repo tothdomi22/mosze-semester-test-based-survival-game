@@ -5,36 +5,83 @@ Elkezded a jatekot?
 2. Nem*#
 [1]
 2
-Elindultok a hid fele, viszont javitast igenyel mivel benotte a dzsungel, igy csak a kessel vagy a kotellel lehet megjavitani.
-1. Kotel segitsegevel tovabbhaladsz*2
-2. Kes segitsegevel tovabbhaladsz(szandekosan hibas destination)*10
+A nagyapad egy nagyon fontos ember volt az eletetekben, mindenkit nagyon megrenditett a halala. Minden tortenetere emlekszel, a megannyi a kalandra, de ahogy nottel fel nehezen tudtad megallapitani hogy igazak-e. Ahogy idosodott, a betegsege egyre jobban legyengitette, es sajnos nem birta lekuzdeni. A vegakarataban a szuleidnek a hazat adta, a hugodnak az ekszereit, ellenben te CSAK egy levelet kaptal.  Egy levelet, ami szamodra jelentektelen volt, mivel csak betuk es szamok voltak benne veletlenszeru sorrendben. Ahogy nezted, egyre mergesebb lettel, es nem ertetted miert ezt kaptad szeretett  nagyapadtol. Tanulmanyoztad tovabb, es a kavalkad kozott megis csak egy rendszert veltel felfedezni. A szamok es a betuk egy szovegge alltak ossze. “MENJ 51°48'05.4"N 176°20'19.7"W “ . A koordinata a varosi konyvtarba vezetett, es ott is egy bizonyos konyvhoz, aminek a cime “Az elveszett kincsek” volt. Ahogy kinyitottad a konyvet egy terkep esett ki belole “BONOBO ISLAND” cimmel. “ Bonobo Island? Hiszen oda megyunk nyaralni!”
+1. Elteszed a terkepet?*2
+2. Nem teszed el a terkepet!*3
 [2]
 2
-Ahogy athaladsz a hidon szemben talaljatok magatokat ket tigrissel.
-1. Nem hasznalod a kesed mert el fog torni es lehet kesobb szukseg lesz ra*6
-2. Hasznalod a kesed hogy megold a tigriseket*3
+Eljott az indulas napja, elozo este kiegeszitetted a hatizsakod tartalmat ezzel az 5 targgyal: Kes, kotel, gyufa, zseblampa es kulacs. Ugy erezted ezek hasznosak lehetnek a kalandjaid soran. Mindenfele problema nelkul elertetek a repterre, es repules kozben sem tortent semmifele baleset. A gep ablakan kinezve meglattad a szigetet, de nem nezett ki ugy mint egy kincses sziget. A gep hamarosan landol, epsegben megerkeztek. El is hataroztad hogy masnap nekiallsz a kincs utan kutatni. Azonban ugy veled, hogy egyedul nem biztos vegig tudod csinlani…
+1. Bevonod a csaladodat*5
+2. Nem vonod be a csaladodat
 [3]
 2
-Hasznalod a kesed a tigrisen, igy tovabbhaldsz. Ahogy bandukolsz tovabb megpillantasz egy fa figuat
-1. Elteszed*4
-2. Nem teszed el*7
+Eljott az indulas napja,habar nem tetted el a terkepet, valami nem hagyott nyugodni , elozo este kiegeszitetted a hatizsakod tartalmat,ezzel az 5 targgyal: Kes, kotel, gyufa, zseblampa es kulacs. Ugy erezted ezek hasznosak lehetnek a kalandjaid soran. Mindenfele problema nelkul elertetek a repterre, es repules kozben sem tortent semmifele baleset. Leszallt a gep, elfogalaltatok a szallasotokat, majd elindultatok felfedezni az ejszakat. A csaladtagjaid hamar lefekudtek, az utazas kifarasztotta oket, de te meg maradtal. Iszogattad a kis italodat az egyik barban, mikor egy gyanus uriember melled lepett, a zsebedbe csusztatott valamit es a fuledbe sugta: “ Legalabb te talald meg!”. Nem ertetted mire gondol ezzel, de nem is gondolkodtal rajta sokat, egeszen masnap reggelig, mikor is megnezted a papirt amit a zsebedbe csusztatott. Ugyanaz a terkep volt amit a konyvtarban talaltal. El is hataroztad hogy masnap nekiallsz a kincs utan kutatni. Azonban ugy veled, hogy egyedul nem biztos vegig tudod csinlani…
+1. Bevonod a csaladodat*5
+2. Nem vonod be a csaladodat
 [4]
-2
-Haladsz tovabb, majd megpillantasz egy banyat, azonban az ajto zarva van. Meglatsz egy kart egy resben az ajtotol nem messze. Kit kersz meg hogy huzza meg?
-1. Te probalod meghuzni*5
-2. Megkered a hugodat, hogy huzza meg.*5
 [5]
 2
-A demo ezzel veget ert! Ujra szeretned kezdeni?
-1. Igen*1
-2. Nem*#
+ Eloszor nem tamogattak az otletet, de sikerult oket meggyoznod azzal, hogy emlitetted nagyapad vegakaratat. A terkepet tanulmanyozva az elso allomas egy banya lesz, de elotte egy hidon kell atkelnetek, ami egy szakadek felett halad at. A hid allapota halmozottan hatranyos helyezteben van, indak nottek be mindenhol a deszkak tobbsege is eltorott, ezert valamilyen eszkoz segitsegevel tudtok atjutni.
+1. Kes*6
+2. Kotel*7
 [6]
 2
-A tigrisek megettek teged es a csaladodat is, igy a jatek veget ert! Ujra szeretned kezdeni?
-1. Igen*1
-2. Nem*#
+Keseddel elvagod az indakat, igy at tudtok kelni a hidon, viszont a kes a szakadekba esett. Ahogy haladtok tovabb, a dzsungelben, hirtelen a fak kozul elougrik ket tigris. Elkezdtek menekulni, am hamar sarokba szorultok. Eszedbe jut a kesed, azzal tulelhetitek. De a kés odaveszett a szakadékba, igy a tigrisek felfalnak. A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen.*1
+2. Nem.*#
 [7]
 2
-A kesobbiekben ennek kovetkezmenye lesz csak no spoilerino, igy a jatek veget ert! Ujra szeretned kezdeni?
+Feletted megpillantasz egy agat, amire ra tudod hurkoni a kotelet, igy at tudtok kelni a szakadekon, viszont a kotelet hatra kellett hagynotok. Ahogy haladtok tovabb, a dzsungelben, hirtelen a fak kozul elougrik ket tigris. Elkeztdek menekulni, am hamar sarokba szorultok. Eszedbe jut a kesed, azzal tulelhetitek. Eloveszed a kesed es nekirontasz a tigriseknek. Hosszas hadkozas utan, gyozedelmesen emelkedsz ki, nehany apro serulessel, de elsz, sajnos a kesed hasznalhatalan lett a harc utan, ezert otthagytad. Haladtok tovabb a banya fele. Utkozben egy fafigurat talasz a foldon, erdekes alakja miatt, ugy gondolod, hogy el kellenne tenni.
+1. Elteszed.*8
+2. Nem teszed el.
+[8]
+3
+Oraknak tuno seta utan eleritek a banya ajtajat, azonban az zarva van. Megprobaljatok kinyitni, de nem sikerul. Viszont egy rest, vesztek eszre, amin keresztul lattok egy kart. Ugy velitek az a kar nyitja az ajtot. Elmelkedtek ki huzza meg a kart. Te, Edesapad es a hugod jelentkeztek.
+1. Meghuzod Te a kart.
+2. A hugod huzza meg a kart*9
+3. Edesapad huzza meg a kart
+[9]
+2
+A hugod minden problema nelkul meghuzza a kart, az ajto kinyilik es folytatjatok az utat…. A banya belseje lampasokkal van megvilagitva, es ketfele agazik a tovabb vezeto ut. Jobbra vagy balra mentek?
+1. Balra.
+2. Jobbra.
+[10]
+2
+Balra indultok el, viszont ahogy lepsz egyet a talaj besullyed alattad, ami elindit egy csapdat. nyilak repulnek ki a falbol es veszeteteket okozzak. A jatek veget ert! Ujra szeretned kezdeni?
 1. Igen*1
 2. Nem*#
+[11]
+2
+Jobbra indultok el, ovatosan haladtok tovabb, a barlang nehez levegoje miatt azonban hamar kiszaradtok. Isztok a kulacsbol?
+1. Isztok a kulacsbol.
+2. Nem isztok a kulacsbol.
+[12]
+2
+Nem isztok a kulacsbol, ugy dontotok haladtok tovabb, am edesanyad ossezesik es nem tud tovabb haladni. A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
+[13]
+2
+Isztok a kulacsbol, mindenki felfrissult es ujult erovel haladtok tovabb. Ahogy haladtok tovabb elkezd szelesedni a barlang, es egy teremben talaljatok magatokat. A kijarat fele veszitek az utat, am hatalmas robaj tori meg a csendet, es a falak elkezdenek kozeledni egymashoz. A foldon megpillantasz egy ismeros format, pont olyan mint a fafigura. 
+1. Nem helyezed bele
+2. Belehelyezed
+[14]
+2
+Nem helyezed bele igy a falak osszenyomnak titeket. A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
+[15]
+2
+Belhelyezed, a falak lassan megallnak, majd visszaternek alapveto helyukre, folytathatjatok az utatokat. Elhagyjatok a termet, es napfeny szurodik be a banyaba, egy lyukat lattok a plafonon ami mellet egy lanc log lefele, ki tudtok jutni a banyabol, ha felmasztok rajta, ellenben meg haladhattok tovabb is a banyaban egyenesen.
+1. Kimasztok
+2. Mentek egyenesen*16
+[16]
+2
+Haladtok tovabb, es latohataron belulre kerul a kijarat. A kijarat elott azonban egy kerdest irtak fel falra, masok szamara ez biztos nehez lenne, de nektek nem okoz gondot, igy nem is forditotok ra nagy figyelmet. Nem ugy mint a fal mellett levo machetere..
+1. Felveszed a machetet
+2. Nem veszed fel a machetet
+[17]
+2
+Felveszed a machetet, es elhagyjatok a banyat. Most hogy ujra latjatok a terkepet eszreveszitek, hogy tobbfele agazik az ut, es nem vagytok benne biztosak merre menjetek tovabb, am ezen sokat nem tudtok gondolkodni, mert egy torzs allja utatokat. Ha tudjatok a valaszt a kerdesre tovabb engednek, es segitenek melyik iranbya induljatok el, ellenben ha nem….
+1. Felveszed a machetet
+2. Nem veszed fel a machetet
