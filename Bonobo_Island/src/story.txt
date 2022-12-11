@@ -134,4 +134,37 @@ Egymas utan kimasztok a resen es elhagyjatok a banyat. Most hogy ujra latjatok a
 2
 A torzsiek bologatnak, helyes . Megmutatjak merre menjetek tovabb, es elkoszontok egymastol. A torzstol valo utasitasok azt mondtak, hogy a folyon kell atmennetek. Elertek a parthoz, ellenben elkezdett besotetedni, el kell dontenetek hogy letaboroztok vagy haladtok tovabb.
 1. Atkeltek
-2. Letaboroztok
+2. Letaboroztok*27
+[27]
+2
+Fat es gyujtost kerestek, majd meggyujtjatok a tuzet. A tuz fenye es melege mellett biztonsagban erzitek magatokat, es az allatok hangja is elcsendesulni tunik. Felvaltva alszotok, es orkodtok a tuz mellett, igy mindenki tud pihenni, es ujult erovel indultok tovabb az uton. Elkezditek a folyo atszeleset, am a folyo hamarosan mocsarra alakul at. Edesapad kialtasa szakitja meg az atkelest. A viz alatti novenyzetbe akadt a laba. A macheted utan nyulsz…
+1. Odadobod neki*29
+2. Nem dobod oda neki*28
+[28]
+2
+Nem dobod oda neki, igy ellepi a viz es megfullad. A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
+[29]
+4
+Sikeresen atdobod edesapadnak a machetet, amivel o kiszabaditja a labat. Mindneki biztonsagban kijutott a mocsarbol. Egy rom tunik fel a lathataron. Fele veszitek az iranyt, amint odaertek azt latjatok, hogy a bejarat zarva van es ajto fele ez a talalos kerdes van irva: -- Mi az, ami a tied, de masok tobbet hasznaljak, mint te?-- 4  kar van az ajto elott, es mindegyik felett egy szo talalhato, arra kovetkeztetsz, hogy az egyik lehet a valasz. Melyik kart huzod meg?
+1. Az autod.*30
+2. A geped*30
+3. A neved*31
+4. A bankkartyad*30
+[30]
+2
+A valasz nem fog megfelelo igy egy falbol kijovo penge kettevagja a csaladod.  A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
+[31]
+2
+Meghuzod a 3. Kart es az ajto kinyilik, es bementek a romba. Romos allapotban talaljatok a helyet, fal, oszlop es plafon omladekok vannak mindenhol. Kisebb nagyobb gond nelkul kikerulitek oket addig, amig egy leomlott falig nem ertek. Az egyetlen ut a falon keresztul vezet, ezert at kell masznotok rajta. Neki is futnal, azonban Edesapad eled all, hogy ez tul veszelyes, szerinte, ha bakot tart neked az egyszerubb es biztonsagosabb lenne. Dontes ele allsz. Megprobalod egyedul, vagy edesapadra hallgatsz?
+1. Apad bakot tart
+2. Egyedul
+[32]
+2
+Apukad bakot tart neked, azonban a fel tetejerol letorik egy darab es apukadat fejbe veri, majd maghal. A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*# 
+[33]
