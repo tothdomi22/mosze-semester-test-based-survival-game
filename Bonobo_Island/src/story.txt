@@ -1,6 +1,6 @@
 [0]
 2
-Elkezded a jatekot?
+Egy kis gyorstalpalo a jatekhoz. A tortenet a TE donteseid alapjan alakul. Kerjuk figyelmesen olvass el mindent, mert a donteseidet nem vonhatod vissza, es vegzetes kovetkezmenyei lehetnek. Valasznak az opciok elott allo szamot add meg peldaul: 1 vagy 2 vagy 3 stb. Sok sikert! Elkezded a jatekot?
 1. Igen*1
 2. Nem*#
 [1]
@@ -20,7 +20,7 @@ Eljott az indulas napja,habar nem tetted el a terkepet, valami nem hagyott nyugo
 2. Nem vonod be a csaladodat*4
 [4]
 2
-Ugy dontesz hogy nem egyedul indulsz neki ennek a kalandnak, azonban sajnos ahogy atkelsz a hidon es eljutsz a barlangig beszolul labad kovek koze, igy segitseg nelkul meghalsz. A jatek veget ert! Ujra szeretned kezdeni?
+Ugy dontesz hogy nem egyedul indulsz neki ennek a kalandnak, azonban sajnos ahogy atkelsz a hidon es eljutsz a barlangig beszorul labad kovek koze, igy segitseg nelkul meghalsz. A jatek veget ert! Ujra szeretned kezdeni?
 1. Igen.*1
 2. Nem.*#
 [5]
@@ -46,7 +46,7 @@ Felveszed, leporolod, majd belerakod a figuat a taskadba. Oraknak tuno seta utan
 3. Edesapad huzza meg a kart*22
 [9]
 2
-A hugod minden problema nelkul meghuzza a kart, az ajto kinyilik es folytatjatok az utat…. A banya belseje lampasokkal van megvilagitva, es ketfele agazik a tovabb vezeto ut. Jobbra vagy balra mentek?
+A hugod minden problema nelkul meghuzza a kart, az ajto kinyilik es folytatjatok az utat. A banya belseje lampasokkal van megvilagitva, es ketfele agazik a tovabb vezeto ut. Jobbra vagy balra mentek?
 1. Balra.*10
 2. Jobbra.*11
 [10]
@@ -81,14 +81,14 @@ Belehelyezed, a falak lassan megallnak, majd visszaternek alapveto helyukre, fol
 2. Mentek egyenesen*16
 [16]
 2
-Haladtok tovabb, es latohataron belulre kerul a kijarat. A kijarat elott azonban egy kerdest irtak fel falra: -- Mi az, negy laba van, asztal de nem szek --, masok szamara ez biztos nehez lenne, de nektek nem okoz gondot, igy nem is forditotok ra nagy figyelmet. Nem ugy mint a fal mellett levo machetere.
+Haladtok tovabb, es latohataron belulre kerul a kijarat. A kijarat elott azonban egy kerdest irtak fel falra: -- Minel tobbet veszel el belolem, annal nagyobb leszek. Mi vagyok? --, masok szamara ez biztos nehez lenne, de nektek nem okoz gondot, igy nem is forditotok ra nagy figyelmet. Nem ugy mint a fal mellett levo machetere.
 1. Felveszed a machetet*17
-2. Nem veszed fel a machetet
+2. Nem veszed fel a machetet*42
 [17]
 2
 Felveszed a machetet, es elhagyjatok a banyat. Most hogy ujra latjatok a terkepet eszreveszitek, hogy tobbfele agazik az ut, es nem vagytok benne biztosak merre menjetek tovabb, am ezen sokat nem tudtok gondolkodni, mert egy torzs allja utatokat. Ha tudjatok a valaszt a kerdesre tovabb engednek, es segitenek melyik iranyba induljatok el. A kovetkezo valaszt adod:
-1. Asztal
-2. Szek
+1. Lyuk*26
+2. Penz*45
 [18]
 3
 Ugy gondolod, hogy sok haszna nem lehet egy kis random figuranak, igy atlepsz rakjta es haladtok tovabb. Oraknak tuno seta utan eleritek a banya ajtajat, azonban az zarva van. Megprobaljatok kinyitni, de nem sikerul. Viszont egy rest, vesztek eszre, amin keresztul lattok egy kart. Ugy velitek az a kar nyitja az ajtot. Elmelkedtek ki huzza meg a kart. Te, Edesapad es a hugod jelentkeztek.
@@ -133,7 +133,7 @@ Egymas utan kimasztok a resen es elhagyjatok a banyat. Most hogy ujra latjatok a
 [26]
 2
 A torzsiek bologatnak, helyes . Megmutatjak merre menjetek tovabb, es elkoszontok egymastol. A torzstol valo utasitasok azt mondtak, hogy a folyon kell atmennetek. Elertek a parthoz, ellenben elkezdett besotetedni, el kell dontenetek hogy letaboroztok vagy haladtok tovabb.
-1. Atkeltek
+1. Atkeltek*49
 2. Letaboroztok*27
 [27]
 2
@@ -160,11 +160,110 @@ A valasz nem fog megfelelo igy egy falbol kijovo penge kettevagja a csaladod.  A
 [31]
 2
 Meghuzod a 3. Kart es az ajto kinyilik, es bementek a romba. Romos allapotban talaljatok a helyet, fal, oszlop es plafon omladekok vannak mindenhol. Kisebb nagyobb gond nelkul kikerulitek oket addig, amig egy leomlott falig nem ertek. Az egyetlen ut a falon keresztul vezet, ezert at kell masznotok rajta. Neki is futnal, azonban Edesapad eled all, hogy ez tul veszelyes, szerinte, ha bakot tart neked az egyszerubb es biztonsagosabb lenne. Dontes ele allsz. Megprobalod egyedul, vagy edesapadra hallgatsz?
-1. Apad bakot tart
-2. Egyedul
+1. Apad bakot tart*32
+2. Egyedul*33
 [32]
 2
 Apukad bakot tart neked, azonban a fel tetejerol letorik egy darab es apukadat fejbe veri, majd maghal. A jatek veget ert! Ujra szeretned kezdeni?
 1. Igen*1
-2. Nem*# 
+2. Nem*#
 [33]
+2
+Megkersz mindenkit, hogy alljon hatrebb es adjon neked helyet, hogy neki futhass minden erodbol. Neki rugaszkodsz es sikeresen felmaszol a fal tetejere. A tuloldalon egy letrat pillantasz meg, amit gyorsan fel is huzol, es leengeded a csaladodnak, igy mindenki atjutott. Tovabb haladtok, es sikeresen kijutottok a rombol. Ismet elkezdett sotetedni, a tavolban egy erdot vesztek eszre, ami elott egy mezo terul el. A taborozason ismet gondolkodtok, de most ez nem lehetseges, nem tudtok mivel tuzet gyujtani. Az egyetlen fenyforras, ami maradt az a zseblampatok. Bekapcsolod, de eppen hogy csak pislakol, barmikor lemerulhet. El kell dontenetek, hogy a mezon valo atkeleshez hasznaljatok, vagy az erdoben?
+1. Mezon hasznaljuk*51
+2. Majd az erdoben hasznaljuk*34
+[34]
+2
+Ugy dontottetek majd csak az erdoben hasznaljatok a zsemblampat, mivel ott tobb a kiszamithatalan tenyezo. Szerencsere, ahogy elindultok kitisztult az eg, es a hold elegendo fenyt nyujt ahhoz, hogy biztonsagban atkeljetek a mezon. Az erdobe erve ket osvennyel alltok szemben. Az egyik teljesen sotet, benove mindenfele gazzal. A masikat megkimelte a termeszet, igy jobban atlathato, majdhogynem vilagos. Melyik osvenyt valasztjatok?
+1. Vilagos*50
+2. Sotet*35
+[35]
+2
+A sotet korbevesz titeket, ugy gondolod itt lenne az ideje bekapcsolni a zseblampat. Bekapcsolod?
+1. Igen*37
+2. Nem*36
+[36]
+2
+Ugy gondolod hogy nagyobb szukseg lehet ra meg kesobb igy nem kapcsolod fel, azonban par lepes utan megbotlasz es raesel a lampadra ezzel teljesen hasznalhatatlanna teve. Haladtok tovabb majd kesobb eltevedtek es meghaltok. A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
+[37]
+2
+A zseblampa fenye megvilagitja az osvenyt. A kezdeti gaz kezd feloszlani es az osveny egyre tisztabb es biztonsagosabb lesz. A zseblampa kialszik, de nem szamit, mert kiertetek az erdobol, es meglatjatok az utolso allomast, amit a terkep is jelzett. A toronyt. Tobb mint 15 meter magas, es ket ut vezet a tetejere. A torony aljan talalhato ajto, es a torony korul vegig futo lepcso. Melyik uton probalsz felmenni?
+1. Ajton keresztul*38
+2. Lepcso segitsegevel*39
+[38]
+2
+Kinyitjatok az ajtot, majd ahogy beleptek a talaj beomlik egy egy verembe kerultok ami tele van kigyoval. A jatek veget ert! Ujra szeretned kezdeni?
+1. Igen*1
+2. Nem*#
+[39]
+2
+ A lepcsot valasztjatok es szorosan a toronyhoz simulva, egymas kezet fogva felmasztok a torony tetjere. A torony tetejere erve meglatjatok azt, amiert ezt az egesz utat megtettetek. Két kincseslada. Az egyik apro, jellegtelen, es por boritja. A masik aranybol van kirakva, diszes es hatalmas. Melyik ladat valasztod?
+ 1. Kicsi*41
+ 2. Nagy*40
+[40]
+2
+ A lada a vilag osszes kincset tartalmazza, gazdagok lesztek, es talaltok 3 masik terkepet is. Ahogy kiurititek a ladat egy irast lattok a lada aljaban.-- Megerte, nem? Udv, Nagyapa --. Koszonjuk, hogy jatszottad Bonobo Island kalandjatekot. Ezzel a jatek veget ert. Ujra akarod kezdeni?
+1. Igen*1
+2. Nem*#
+[41]
+2
+A ladat kinyitvan tucatnyi mergespok ugrik ki es megcsipi a hugodat. Ezzel a jatek veget ert. Ujra akarod kezdeni?
+1. Igen*1
+2. Nem*#
+[42]
+2
+Ignoralod a machetet, es elhagyjatok a banyat. Most hogy ujra latjatok a terkepet eszreveszitek, hogy tobbfele agazik az ut, es nem vagytok benne biztosak merre menjetek tovabb, am ezen sokat nem tudtok gondolkodni, mert egy torzs allja utatokat. Ha tudjatok a valaszt a kerdesre tovabb engednek, es segitenek melyik iranyba induljatok el. A kovetkezo valaszt adod:
+1. Lyuk*43
+2. Penz*48
+[43]
+2
+A torzsiek bologatnak, helyes . Megmutatjak merre menjetek tovabb, es elkoszontok egymastol. A torzstol valo utasitasok azt mondtak, hogy a folyon kell atmennetek. Elertek a parthoz, ellenben elkezdett besotetedni, el kell dontenetek hogy letaboroztok vagy haladtok tovabb.
+1. Atkeltek*49
+2. Letaboroztok*44
+[44]
+2
+Fat es gyujtost kerestek, majd meggyujtjatok a tuzet. A tuz fenye es melege mellett biztonsagban erzitek magatokat, es az allatok hangja is elcsendesulni tunik. Felvaltva alszotok, es orkodtok a tuz mellett, igy mindenki tud pihenni, es ujult erovel indultok tovabb az uton. Elkezditek a folyo atszeleset, am a folyo hamarosan mocsarra alakul at. Edesapad kialtasa szakitja meg az atkelest. A viz alatti novenyzetbe akadt a laba. A macheted utan nyulsz, azonban a korabbiakban ugy dontottel hogy nem veszed fel egy apukad lassan megfullad. Ezzel a jatek veget ert. Ujra akarod kezdeni?
+1. Igen*1
+2. Nem*#
+[45]
+2
+A torzsiek razzak a fejuket, helytelen . Mondjak hogy elvisznek rabszolgalnak, azonban eszedbe jutott hogy nalad van meg a machete. Megprobalod legyozni oket?
+1. Igen*47
+2. Nem*46
+[46]
+2
+Ezzel elindulnak veletek a falvukba es rabszolgakent toltod hatralevo eleted. Ezzel a jatek veget ert. Ujra akarod kezdeni?
+1. Igen*1
+2. Nem*#
+[47]
+2
+A torzs felet lemeszarolod, igy akik meg eletben vannak megmutatjak merre menjetek tovabb az eletukert cserebe. A torzstol valo utasitasok azt mondtak, hogy a folyon kell atmennetek. Elertek a parthoz, ellenben elkezdett besotetedni, el kell dontenetek hogy letaboroztok vagy haladtok tovabb.
+1. Atkeltek*49
+2. Letaboroztok*44
+[48]
+2
+A torzsiek razzak a fejuket, helytelen.Ezzel elindulnak veletek a falvukba es rabszolgakent toltod hatralevo eleted. Ezzel a jatek veget ert. Ujra akarod kezdeni?
+1. Igen*1
+2. Nem*#
+[49]
+2
+Atkeltek a folyon, majd tuzet szeretnetek gyujtani, azonban a gyufa vizes lett, igy nem sikerul. Az ido teltevel egyre tobb allathangot vesztek eszre majd felfalnak titeket. Ezzel a jatek veget ert. Ujra akarod kezdeni?
+1. Igen*1
+2. Nem*#
+[50]
+2
+A vilagos ut mellett dontotok, igy elindultok annak iranyaba. Telnek mulnak a percek, majd egy futohomokos reszhez ertek, ahol az hugod elkezd elsullyedni. Nem sikerult kihuzni, igy meghal. Ezzel a jatek veget ert. Ujra akarod kezdeni?
+1. Igen*1
+2. Nem*#
+[51]
+2
+Ugy dontottetek felkapcsoljatok a zsemblampat es a mezon haladtok at. Az erdobe erve ket osvennyel alltok szemben. Az egyik teljesen sotet, benove mindenfele gazzal. A masikat megkimelte a termeszet, igy jobban atlathato, majdhogynem vilagos. Melyik osvenyt valasztjatok?
+1. Vilagos*50
+2. Sotet*52
+[52]
+2
+Elindultok a sotet ut iranyaba, azonban amikor megprobalnatok felkapcsolni a lampat, sajnalattal jottok ra, hogy le van merulve, igy anyukad javaslatara inkabb visszafordultok. Igy elindultok a vilagos ut iranyaba. Telnek mulnak a percek, majd egy futohomokos reszhez ertek, ahol az hugod elkezd elsullyedni. Nem sikerult kihuzni, igy meghal. Ezzel a jatek veget ert. Ujra akarod kezdeni?
+1. Igen*1
+2. Nem*#
