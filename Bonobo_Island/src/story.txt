@@ -117,7 +117,7 @@ Edesapad megprobalja meghuzni a kart, azonban beszorul es kiszabaditasanak proba
 2. Nem*#
 [23]
 2
-Sikeresen bemaszol a resen, es meghuzod kart az ajto kinyilik, ellenben a kulcsod megserul es a viz kifolyik belole. A banya belseje lampasokkal van megvilagitva, es ketfele agazik a tovabb vezeto ut. Jobbra vagy balra mentek?
+Sikeresen bemaszol a resen, es meghuzod kart az ajto kinyilik, ellenben a kulacsod megserul es a viz kifolyik belole. A banya belseje lampasokkal van megvilagitva, es ketfele agazik a tovabb vezeto ut. Jobbra vagy balra mentek?
 1. Balra.*10
 2. Jobbra.*24
 [24]
