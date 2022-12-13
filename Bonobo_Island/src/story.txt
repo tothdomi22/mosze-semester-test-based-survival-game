@@ -1,6 +1,6 @@
 [0]
 2
-Egy kis gyorstalpalo a jatekhoz. A tortenet a TE donteseid alapjan alakul. Kerjuk figyelmesen olvass el mindent, mert a donteseidet nem vonhatod vissza, es vegzetes kovetkezmenyei lehetnek. Valasznak az opciok elott allo szamot add meg peldaul: 1 vagy 2 vagy 3 stb. Sok sikert! Elkezded a jatekot?
+Egy kis gyorstalpalo a jatekhoz. A tortenet a TE donteseid alapjan alakul. Kerjuk figyelmesen olvass el mindent, mert a donteseidet nem vonhatod vissza, es vegzetes kovetkezmenyei lehetnek. Valasznak az opciok elott allo szamot add meg peldaul: 1 vagy 2 vagy 3 stb. Sok sikert!  Megertette es elkezdi a koret?
 1. Igen*1
 2. Nem*#
 [1]
@@ -15,7 +15,7 @@ Eljott az indulas napja, elozo este kiegeszitetted a hatizsakod tartalmat ezzel 
 2. Nem vonod be a csaladodat*4
 [3]
 2
-Eljott az indulas napja,habar nem tetted el a terkepet, valami nem hagyott nyugodni , elozo este kiegeszitetted a hatizsakod tartalmat,ezzel az 5 targgyal: Kes, kotel, gyufa, zseblampa es kulacs. Ugy erezted ezek hasznosak lehetnek a kalandjaid soran. Mindenfele problema nelkul elertetek a repterre, es repules kozben sem tortent semmifele baleset. Leszallt a gep, elfogalaltatok a szallasotokat, majd elindultatok felfedezni az ejszakat. A csaladtagjaid hamar lefekudtek, az utazas kifarasztotta oket, de te meg maradtal. Iszogattad a kis italodat az egyik barban, mikor egy gyanus uriember melled lepett, a zsebedbe csusztatott valamit es a fuledbe sugta: --Legalabb te talald meg!--. Nem ertetted mire gondol ezzel, de nem is gondolkodtal rajta sokat, egeszen masnap reggelig, mikor is megnezted a papirt amit a zsebedbe csusztatott. Ugyanaz a terkep volt amit a konyvtarban talaltal. El is hataroztad hogy masnap nekiallsz a kincs utan kutatni. Azonban ugy veled, hogy egyedul nem biztos vegig tudod csinlani.
+Eljott az indulas napja, habar nem tetted el a terkepet, valami nem hagyott nyugodni , elozo este kiegeszitetted a hatizsakod tartalmat,ezzel az 5 targgyal: Kes, kotel, gyufa, zseblampa es kulacs. Ugy erezted ezek hasznosak lehetnek a kalandjaid soran. Mindenfele problema nelkul elertetek a repterre, es repules kozben sem tortent semmifele baleset. Leszallt a gep, elfogalaltatok a szallasotokat, majd elindultatok felfedezni az ejszakat. A csaladtagjaid hamar lefekudtek, az utazas kifarasztotta oket, de te meg maradtal. Iszogattad a kis italodat az egyik barban, mikor egy gyanus uriember melled lepett, a zsebedbe csusztatott valamit es a fuledbe sugta: --Legalabb te talald meg!--. Nem ertetted mire gondol ezzel, de nem is gondolkodtal rajta sokat, egeszen masnap reggelig, mikor is megnezted a papirt amit a zsebedbe csusztatott. Ugyanaz a terkep volt amit a konyvtarban talaltal. El is hataroztad hogy masnap nekiallsz a kincs utan kutatni. Azonban ugy veled, hogy egyedul nem biztos vegig tudod csinalni.
 1. Bevonod a csaladodat*5
 2. Nem vonod be a csaladodat*4
 [4]
